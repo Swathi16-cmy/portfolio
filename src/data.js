@@ -85,7 +85,8 @@ export const projects = [
       '17 pytest API tests run on every push with GitHub Actions.',
     ],
     stack: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'JWT', 'React', 'LLM'],
-    code: 'https://github.com/Swathi16-cmy/ai-proposal-writer', demo: '',
+    code: 'https://github.com/Swathi16-cmy/ai-proposal-writer', demo: 'https://ai-proposal-writer-wocl.onrender.com',
+    demoNote: 'Free hosting: the demo may take up to a minute to wake up.',
   },
 ]
 

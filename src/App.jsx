@@ -201,11 +201,12 @@ export default function App() {
                 {p.points?.length > 0 && <Points items={p.points} />}
                 <div className="mt-auto pt-2"><Tags items={p.stack} /></div>
                 {(p.code || p.demo) && (
-                  <div className="flex gap-4 text-sm text-cyan-300">
-                    {p.code && <a href={p.code} {...external} className="inline-flex items-center gap-1 hover:underline">Code <ExternalLink size={14} /></a>}
-                    {p.demo && <a href={p.demo} {...external} className="inline-flex items-center gap-1 hover:underline">Live demo <ExternalLink size={14} /></a>}
+                  <div className="flex flex-wrap gap-3 text-sm">
+                    {p.demo && <a href={p.demo} {...external} className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-indigo-500 to-cyan-500 px-4 py-2 font-semibold text-white hover:opacity-90">Live demo <ExternalLink size={14} /></a>}
+                    {p.code && <a href={p.code} {...external} className="inline-flex items-center gap-1.5 rounded-full border border-white/20 px-4 py-2 text-cyan-200 hover:bg-white/10"><GitHubIcon size={14} /> Code</a>}
                   </div>
                 )}
+                {p.demo && p.demoNote && <p className="text-xs text-slate-500">{p.demoNote}</p>}
               </motion.article>
             ))}
           </div>
